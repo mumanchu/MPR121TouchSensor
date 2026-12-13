@@ -26,6 +26,8 @@ A complete example sketch will be added soon.
 
 There are a couple of other Arduino MPR121 libraries out there. One is too small, the other is too big.
 
+This library has these features...
+
 - Fully configured GPIO handling (other libraries have none)
 - Additional checks (when using `#ifdef DEBUG`) to ensure your clone chip is working properly
 - `dumpRegisters(Stream*)` method so you can see what's happening
